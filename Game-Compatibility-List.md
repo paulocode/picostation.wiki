@@ -8,6 +8,6 @@
 
 🟡 - Fully playable but sometimes with extended load times
 
-🟠 - Playable but sometimes freezes or glitches
+🟠 - When it boots, is playable but sometimes freezes or glitches
 
 🔴 - Does not boot at all
