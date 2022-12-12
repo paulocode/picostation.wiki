@@ -4,7 +4,7 @@
 | Crash Bandicoot 3  | SCUS-94244  | 🟠  |
 | Silent Hill  |  SLUS-00707 | 🔴  |
 
-🟢 - Fully playable, no glitches or extended load times
+🟢 - Fully playable, no glitches nor extended load times
 
 🟡 - Fully playable but sometimes with extended load times
 
