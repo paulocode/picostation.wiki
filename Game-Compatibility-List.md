@@ -1,10 +1,10 @@
-| Title  | ID  | Compatibility |
-|---|---|---|
-| Castlevania Chronicles  | SLES-03532  | 🟡/🟠  |
-| Crash Bandicoot 3  | SCUS-94244  | 🟡/🟠  |
-| Die Hard Trilogy  | SLES-00445  | 🟡/🟠  |
-| Silent Hill  |  SLUS-00707 | 🔴  |
-| Spyro The Dragon  | SCUS-94228  | 🟡/🟠  |
+| Title  | ID  | Compatibility | Comment |
+|---|---|---|---|
+| Castlevania Chronicles  | SLES-03532  | 🟡/🟠  | Sometimes missing sprites / music  |
+| Crash Bandicoot 3  | SCUS-94244  | 🟡/🟠  |  |
+| Die Hard Trilogy  | SLES-00445  | 🟡/🟠  | Not loading after menu |
+| Silent Hill  |  SLUS-00707 | 🔴  |  |
+| Spyro The Dragon  | SCUS-94228  | 🟡/🟠  |  |
 
 
 🟢 - Fully playable, no glitches nor extended load times
