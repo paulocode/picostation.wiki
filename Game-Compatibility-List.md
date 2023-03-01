@@ -1,8 +1,9 @@
 | Title  | ID  | Compatibility | Comment |
 |---|---|---|---|
 | Castlevania Chronicles  | SLES-03532  | 🟡/🟠  | Sometimes missing sprites / music  |
+| Castlevania Symphony of the Night | SLUS-00067 | 🟠  | Not loading after menu |
 | Crash Bandicoot 3  | SCUS-94244  | 🟡/🟠  |  |
-| Die Hard Trilogy  | SLES-00445  | 🟡/🟠  | Not loading after menu |
+| Die Hard Trilogy  | SLES-00445  | 🟠  | Not loading after menu |
 | Silent Hill  |  SLUS-00707 | 🔴  |  |
 | Spyro The Dragon  | SCUS-94228  | 🟡/🟠  |  |
 
