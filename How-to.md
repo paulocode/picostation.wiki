@@ -1,6 +1,6 @@
 - Assemble [PCB](https://github.com/paulocode/picostation_pcb)
 
-- Solder <a href="https://github.com/x-station/xstation-releases">Xstation QSB</a> (including pin lifting) or <a href="https://mmmonkey.co.uk/xstation-sony-playstation-install-notes-and-pinout/>"Slow Solder Board</a>
+- Solder <a href="https://github.com/x-station/xstation-releases">Xstation QSB</a> (including pin lifting) or <a href="https://mmmonkey.co.uk/xstation-sony-playstation-install-notes-and-pinout/">Slow Solder Board</a>
 
 - Double / triple check <a href="https://mmmonkey.co.uk/xstation-sony-playstation-install-notes-and-pinout/">each connection</a>, from the alt-point to the FFC connector point on the picostation board, <a href="https://ibb.co/mDNDc8C">PCB pinout</a>
 
