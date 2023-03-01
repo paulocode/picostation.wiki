@@ -12,4 +12,6 @@
 
 - Insert SD Card into PCB
 
+- Close the lid
+
 - Boot your PS1, Enjoy
