@@ -5,7 +5,7 @@
 | Crash Bandicoot 3  | SCUS-94244  | 1 / 2 |  |
 | Die Hard Trilogy  | SLES-00445  | 2 | Not loading after menu |
 | LSD: Dream Emulator | SLPS-01642  | 2 | Not loading menu |
-| Silent Hill  |  SLUS-00707 | 3 |  |
+| Silent Hill  |  SLUS-00707 | 0 |  |
 | Spyro The Dragon  | SCUS-94228  | 1 / 2  |  |
 
 
