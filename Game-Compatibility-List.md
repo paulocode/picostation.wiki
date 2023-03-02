@@ -1,5 +1,5 @@
 | Title  | ID  | Compatibility | Comment |
-|---|---|---|---|
+|---|:-:|:-:|---|
 | Castlevania Chronicles  | SLES-03532  | 1🟠/2🟡 | Sometimes missing sprites / music  |
 | Castlevania Symphony of the Night | SLUS-00067 | 1🟠 | Not loading after menu |
 | Crash Bandicoot 3  | SCUS-94244  | 1🟠/2🟡 |  |
